@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>69 - trabaje, coma, viva | Presente de subjuntivo: verbos regulares</title>
+    <link rel="stylesheet" href="styles.css?v=1.0">
+    <style>
+        :root {
+            --primary-pink: #FF79AC;
+            --secondary-pink: #FFB3D1;
+            --light-pink-bg: #FFF5F9;
+            --text-black: #121118;
+            --bg-white: #FFFFFF;
+            --divider-gray: #E0E0E0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-white);
+            color: var(--text-black);
+            font-family: 'Platform Medium', 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 2.5rem;
+        }
+
+        /* Cabecera de Lección */
+        .lesson-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--divider-gray);
+        }
+
+        .lesson-number-box {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-size: 3rem;
+            font-weight: bold;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            line-height: 1.1;
+            text-align: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .lesson-number-box::after {
+            content: '';
+            display: block;
+            height: 6px;
+            background-color: var(--secondary-pink);
+            margin-top: 8px;
+            border-radius: 2px;
+        }
+
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            font-style: italic;
+            color: var(--text-black);
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: normal;
+            color: var(--primary-pink);
+            line-height: 1.25;
+            border-bottom: none;
+        }
+
+        /* Imagen Principal */
+        .illustration-wrapper {
+            width: 100%;
+            margin: 1.5rem 0 2rem 0;
+            text-align: center;
+        }
+
+        .illustration-wrapper img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .intro-text {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        /* Viñetas Principales */
+        .bullet-section {
+            margin-bottom: 1.8rem;
+        }
+
+        .bullet-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .bullet-circle {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        /* Tabla y Cuadro de Atención */
+        .conjugation-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 1.5rem;
+            align-items: start;
+            margin-top: 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        table.conj-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1.05rem;
+        }
+
+        table.conj-table th {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            padding: 0.45rem 0.8rem;
+            text-align: left;
+        }
+
+        table.conj-table th:first-child {
+            background-color: transparent;
+        }
+
+        table.conj-table td {
+            padding: 0.32rem 0.8rem;
+            border-right: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table td:last-child {
+            border-right: none;
+        }
+
+        table.conj-table td.pronoun-col {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            border-right: none;
+            width: 36%;
+        }
+
+        /* Cuadro de Atención */
+        .atencion-box {
+            margin-top: 0;
+        }
+
+        .atencion-badge-row {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .atencion-badge {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            font-size: 0.9rem;
+            padding: 0.2rem 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+        }
+
+        .atencion-stripe-1 {
+            width: 8px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-stripe-2 {
+            width: 4px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-content {
+            background-color: var(--light-pink-bg);
+            border: 1px solid var(--primary-pink);
+            border-left: 4px solid var(--primary-pink);
+            padding: 0.9rem 1.1rem;
+            font-size: 1rem;
+            line-height: 1.55;
+        }
+
+        .atencion-row {
+            display: grid;
+            grid-template-columns: 65px 1fr;
+            margin-bottom: 0.45rem;
+        }
+
+        .atencion-row:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Sub-listas y ejemplos */
+        .indented-examples {
+            margin-left: 2.2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .sub-point {
+            margin-left: 1.4rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .sub-point-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .dash-mark {
+            font-weight: bold;
+            color: var(--text-black);
+            margin-right: 0.3rem;
+        }
+
+        /* Etiquetas de Referencia de Unidades */
+        .unit-ref {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-left: 0.4rem;
+            vertical-align: middle;
+        }
+
+        .unit-triangle {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 9px solid var(--primary-pink);
+        }
+
+        .unit-bar {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            font-size: 0.92rem;
+            padding: 0.15rem 0.9rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .unit-bar strong {
+            font-weight: bold;
+            margin-right: 0.25rem;
+        }
+
+        .unit-accent-1 {
+            width: 6px;
+            height: 24px;
+            background-color: var(--primary-pink);
+            margin-left: -3px;
+        }
+
+        .unit-accent-2 {
+            width: 24px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+            margin-left: -3px;
+        }
+
+        /* Filas de estructuras y ejemplos */
+        .structure-grid {
+            margin-left: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .structure-row {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 1.5rem;
+            align-items: baseline;
+        }
+
+        .examples-two-col {
+            margin-left: 1.4rem;
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 1.5rem;
+        }
+
+        .example-single {
+            margin-left: 1.4rem;
+            margin-top: 0.25rem;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .lesson-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+            .conjugation-grid,
+            .structure-row,
+            .examples-two-col {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="lesson-header">
+            <div class="lesson-number-box">69</div>
+            <div class="header-titles">
+                <h1>trabaje, coma, viva</h1>
+                <h2>Presente subjuntivo: verbos regulares</h2>
+            </div>
+        </header>
+
+        <!-- Imagen combinada -->
+        <div class="illustration-wrapper">
+            <img src="imagen69.jpeg" alt="Ilustraciones de uso del presente de subjuntivo">
+        </div>
+
+        <!-- Introducción -->
+        <p class="intro-text">
+            <em>Trabajes, comáis</em> y <em>esté</em> son formas del presente de subjuntivo.
+        </p>
+
+        <!-- Punto 1: Formación -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>Formación del presente de subjuntivo: verbos regulares</span>
+            </div>
+
+            <div class="conjugation-grid">
+                <!-- Tabla de conjugación -->
+                <table class="conj-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>trabaj-ar</th>
+                            <th>com-er</th>
+                            <th>viv-ir</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="pronoun-col">(yo)</td>
+                            <td>trabaj-e</td>
+                            <td>com-a</td>
+                            <td>viv-a</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(tú)</td>
+                            <td>trabaj-es</td>
+                            <td>com-as</td>
+                            <td>viv-as</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(usted)</td>
+                            <td>trabaj-e</td>
+                            <td>com-a</td>
+                            <td>viv-a</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(él, ella)</td>
+                            <td>trabaj-e</td>
+                            <td>com-a</td>
+                            <td>viv-a</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(nosotros, nosotras)</td>
+                            <td>trabaj-emos</td>
+                            <td>com-amos</td>
+                            <td>viv-amos</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(vosotros, vosotras)</td>
+                            <td>trabaj-éis</td>
+                            <td>com-áis</td>
+                            <td>viv-áis</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(ustedes)</td>
+                            <td>trabaj-en</td>
+                            <td>com-an</td>
+                            <td>viv-an</td>
+                        </tr>
+                        <tr>
+                            <td class="pronoun-col">(ellos, ellas)</td>
+                            <td>trabaj-en</td>
+                            <td>com-an</td>
+                            <td>viv-an</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Cuadro ATENCIÓN -->
+                <div class="atencion-box">
+                    <div class="atencion-badge-row">
+                        <span class="atencion-badge">ATENCIÓN:</span>
+                        <span class="atencion-stripe-1"></span>
+                        <span class="atencion-stripe-2"></span>
+                    </div>
+                    <div class="atencion-content">
+                        <div class="atencion-row">
+                            <span>dar:</span>
+                            <span>d-é, d-es, d-é, d-é,<br>d-emos, d-eis, d-en, d-en</span>
+                        </div>
+                        <div class="atencion-row">
+                            <span>estar:</span>
+                            <span>est-é, est-és, est-é,<br>est-emos, est-éis, est-én, est-én</span>
+                        </div>
+                        <div class="atencion-row">
+                            <span>ser:</span>
+                            <span>se-a, se-as, se-a, se-a,<br>se-amos, se-áis, se-an, se-an</span>
+                        </div>
+                        <div class="atencion-row">
+                            <span>ver:</span>
+                            <span>ve-a, ve-as, ve-a, ve-a,<br>ve-amos, ve-áis, ve-an, ve-an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Punto 2: Tiempo verbal -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>El presente de subjuntivo puede referirse al presente o al futuro.</span>
+            </div>
+            <div class="indented-examples">
+                <div>Presente: <em>Puede que Sonia <strong>esté ahora</strong> en casa.</em></div>
+                <div>Futuro: <em>Mi padre quiere que le <strong>ayude mañana</strong>.</em></div>
+            </div>
+        </section>
+
+        <!-- Punto 3: Usos -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>El presente de subjuntivo se usa:</span>
+                <span class="unit-ref">
+                    <span class="unit-triangle"></span>
+                    <span class="unit-bar"><strong>UNIDAD 75:</strong> Expresar deseos</span>
+                    <span class="unit-accent-1"></span>
+                    <span class="unit-accent-2"></span>
+                </span>
+            </div>
+
+            <!-- Sub-punto 1: Deseos -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y construcciones que expresan deseo.</span>
+                </div>
+                <div class="structure-grid">
+                    <div class="structure-row">
+                        <div><em>¡Que +</em> presente de subjuntivo!</div>
+                        <div><em>Esa paella tiene muy buen aspecto. <strong>¡Que aproveche!</strong></em></div>
+                    </div>
+                    <div class="structure-row">
+                        <div></div>
+                        <div><em>Hasta luego. <strong>¡Que te mejores!</strong></em></div>
+                    </div>
+                    <div class="structure-row">
+                        <div><em>¡Ojalá (que) +</em> presente de subjuntivo!</div>
+                        <div><em>Juan ha tenido un accidente. <strong>¡Ojalá (que)</strong> no <strong>sea</strong> grave!</em></div>
+                    </div>
+                    <div class="structure-row">
+                        <div style="grid-column: 1 / -1;"><em>Querer, esperar... + que +</em> presente de subjuntivo</div>
+                    </div>
+                    <div class="structure-row">
+                        <div></div>
+                        <div>
+                            <em>¿Puedes venir, Sonia? <strong>Quiero que</strong> me <strong>ayudes</strong>.</em><br>
+                            <em><strong>Espero que seáis</strong> muy felices.</em>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 2: Probabilidad o duda -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan probabilidad o duda.</span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 76:</strong> Expresar probabilidad (1)</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="structure-grid">
+                    <div class="structure-row">
+                        <div><em>Quizá(s) / Tal vez</em></div>
+                        <div><em>–¿Te ha llamado Adela? –No. <strong>Quizá</strong> me <strong>llame</strong> esta noche.</em></div>
+                    </div>
+                    <div class="structure-row">
+                        <div><em>Es probable que</em></div>
+                        <div><em><strong>Es probable que</strong> el Boca Juniors <strong>gane</strong> la copa este año.</em></div>
+                    </div>
+                    <div class="structure-row">
+                        <div><em>Puede que</em></div>
+                        <div><em>No estoy segura, pero <strong>puede que</strong> me <strong>suban</strong> el sueldo.</em></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 3: Sentimientos -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan diversos sentimientos: sorpresa, alegría, agrado, desagrado, asombro, miedo...</span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 78:</strong> Expresar emociones y sentimientos</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em><strong>Me gusta que seáis</strong> educados, niños.</em></div>
+                    <div><em><strong>Tengo miedo de que</strong> me <strong>echen</strong> del trabajo.</em></div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 4: Valoraciones -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span>
+                        <span class="dash-mark">–</span> con expresiones que sirven para valorar acciones o situaciones:<br>
+                        <span style="margin-left: 1.1rem;"><em>es bueno/malo que, me parece bien/mal que, es lógico que...</em></span>
+                    </span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 79:</strong> Expresar valoraciones</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em><strong>Es bueno que estudies</strong>.</em></div>
+                    <div><em><strong>Es normal</strong> que ganen. Son mejores que nosotros.</em></div>
+                </div>
+                <div class="example-single">
+                    <em><strong>No me parece bien</strong> que <strong>veáis</strong> tantas películas violentas.</em>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Navegación mediante tecla Enter entre campos interactivos si se añaden en el futuro
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' && (event.target.tagName === 'INPUT' || event.target.tagName === 'SELECT')) {
+                event.preventDefault();
+                const inputs = Array.from(document.querySelectorAll('input:not([disabled]), select:not([disabled])'));
+                const index = inputs.indexOf(event.target);
+                if (index > -1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
