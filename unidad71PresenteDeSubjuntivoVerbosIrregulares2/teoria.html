@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>71 - pueda, juegue, duerme | Presente de subjuntivo: verbos irregulares (2)</title>
+    <link rel="stylesheet" href="styles.css?v=1.0">
+    <style>
+        :root {
+            --primary-pink: #FF79AC;
+            --secondary-pink: #FFB3D1;
+            --light-pink-bg: #FFF5F9;
+            --text-black: #121118;
+            --bg-white: #FFFFFF;
+            --divider-gray: #E0E0E0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-white);
+            color: var(--text-black);
+            font-family: 'Platform Medium', 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 2.5rem;
+        }
+
+        /* Cabecera de Lección */
+        .lesson-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--divider-gray);
+        }
+
+        .lesson-number-box {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-size: 3rem;
+            font-weight: bold;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            line-height: 1.1;
+            text-align: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .lesson-number-box::after {
+            content: '';
+            display: block;
+            height: 6px;
+            background-color: var(--secondary-pink);
+            margin-top: 8px;
+            border-radius: 2px;
+        }
+
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            font-style: italic;
+            color: var(--text-black);
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: normal;
+            color: var(--primary-pink);
+            line-height: 1.25;
+            border-bottom: none;
+        }
+
+        /* Viñetas Principales */
+        .bullet-section {
+            margin-bottom: 1.8rem;
+        }
+
+        .bullet-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .bullet-circle {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        /* Bloque Superior de Tablas (o -> ue / u -> ue) */
+        .top-tables-wrapper {
+            display: grid;
+            grid-template-columns: 1.85fr 1fr;
+            gap: 1.8rem;
+            margin-left: 1.5rem;
+            margin-bottom: 0.9rem;
+            align-items: start;
+        }
+
+        .vowel-shift-label {
+            font-weight: bold;
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .vowel-shift-label .arrow-play {
+            color: var(--primary-pink);
+            font-size: 0.8rem;
+        }
+
+        .shift-offset-soñar {
+            margin-left: 38%;
+        }
+
+        .shift-offset-dormir {
+            margin-left: 52%;
+        }
+
+        table.conj-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1.05rem;
+        }
+
+        table.conj-table th {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            padding: 0.4rem 0.8rem;
+            text-align: center;
+        }
+
+        table.conj-table th:first-child {
+            background-color: transparent;
+        }
+
+        table.conj-table td {
+            padding: 0.28rem 0.8rem;
+            border-right: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table td:last-child {
+            border-right: none;
+        }
+
+        table.conj-table.bordered-box td:last-child {
+            border-right: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table.bordered-box tr:last-child td:not(.pronoun-col) {
+            border-bottom: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table td.pronoun-col {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            border-right: none;
+            width: 38%;
+        }
+
+        .otros-block {
+            margin-left: 1.5rem;
+            margin-bottom: 1.3rem;
+            font-size: 1.05rem;
+            line-height: 1.55;
+        }
+
+        /* Cuadro ATENCIÓN */
+        .atencion-box {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+            max-width: 680px;
+        }
+
+        .atencion-badge-row {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .atencion-badge {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            font-size: 0.9rem;
+            padding: 0.2rem 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+        }
+
+        .atencion-stripe-1 {
+            width: 8px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-stripe-2 {
+            width: 4px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-content {
+            background-color: var(--light-pink-bg);
+            border: 1px solid var(--primary-pink);
+            border-left: 4px solid var(--primary-pink);
+            padding: 0.85rem 1.2rem;
+            font-size: 1.02rem;
+            line-height: 1.6;
+        }
+
+        /* Bloque Medio: o -> ue/u + Imagen */
+        .mid-split-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 2rem;
+            margin-left: 1.5rem;
+            margin-bottom: 1.4rem;
+            align-items: center;
+        }
+
+        .side-image img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        /* Sub-puntos de usos */
+        .sub-point {
+            margin-left: 1.5rem;
+            margin-bottom: 1.1rem;
+        }
+
+        .sub-point-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .dash-mark {
+            font-weight: bold;
+            color: var(--text-black);
+            margin-right: 0.3rem;
+        }
+
+        .examples-two-col {
+            margin-left: 1.6rem;
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .example-single {
+            margin-left: 1.6rem;
+            margin-top: 0.25rem;
+        }
+
+        /* Referencias de Unidades */
+        .unit-ref {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            vertical-align: middle;
+        }
+
+        .unit-triangle {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 9px solid var(--primary-pink);
+            flex-shrink: 0;
+        }
+
+        .unit-bar {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            font-size: 0.9rem;
+            padding: 0.15rem 0.9rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .unit-bar strong {
+            font-weight: bold;
+            margin-right: 0.25rem;
+        }
+
+        .unit-accent-1 {
+            width: 6px;
+            height: 24px;
+            background-color: var(--primary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        .unit-accent-2 {
+            width: 22px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .lesson-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+            .top-tables-wrapper,
+            .mid-split-wrapper,
+            .examples-two-col {
+                grid-template-columns: 1fr;
+                margin-left: 0;
+            }
+            .shift-offset-soñar,
+            .shift-offset-dormir {
+                margin-left: 0;
+            }
+            .otros-block,
+            .atencion-box,
+            .sub-point {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="lesson-header">
+            <div class="lesson-number-box">71</div>
+            <div class="header-titles">
+                <h1>pueda, juegue, duerme</h1>
+                <h2>Presente de subjuntivo: verbos irregulares (2)</h2>
+            </div>
+        </header>
+
+        <!-- Punto 1: Formación -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>Formación del presente de subjuntivo: verbos irregulares (2)</span>
+            </div>
+
+            <!-- Bloque superior: o -> ue y u -> ue -->
+            <div class="top-tables-wrapper">
+                <div>
+                    <div class="vowel-shift-label shift-offset-soñar">
+                        o <span class="arrow-play">▶</span> ue
+                    </div>
+                    <table class="conj-table">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>soñ-ar</th>
+                                <th>pod-er</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="pronoun-col">(yo)</td>
+                                <td>s<strong>ue</strong>ñ-e</td>
+                                <td>p<strong>ue</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(tú)</td>
+                                <td>s<strong>ue</strong>ñ-es</td>
+                                <td>p<strong>ue</strong>d-as</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(usted)</td>
+                                <td>s<strong>ue</strong>ñ-e</td>
+                                <td>p<strong>ue</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(él, ella)</td>
+                                <td>s<strong>ue</strong>ñ-e</td>
+                                <td>p<strong>ue</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(nosotros, nosotras)</td>
+                                <td>soñ-emos</td>
+                                <td>pod-amos</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(vosotros, vosotras)</td>
+                                <td>soñ-eis</td>
+                                <td>pod-áis</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ustedes)</td>
+                                <td>s<strong>ue</strong>ñ-en</td>
+                                <td>p<strong>ue</strong>d-an</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ellos, ellas)</td>
+                                <td>s<strong>ue</strong>ñ-en</td>
+                                <td>p<strong>ue</strong>d-an</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div>
+                    <div class="vowel-shift-label">
+                        u <span class="arrow-play">▶</span> ue
+                    </div>
+                    <table class="conj-table bordered-box">
+                        <thead>
+                            <tr>
+                                <th style="background-color: var(--primary-pink);">jug-ar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-e</td>
+                            </tr>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-es</td>
+                            </tr>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-e</td>
+                            </tr>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-e</td>
+                            </tr>
+                            <tr>
+                                <td>jugu-emos</td>
+                            </tr>
+                            <tr>
+                                <td>jugu-éis</td>
+                            </tr>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-en</td>
+                            </tr>
+                            <tr>
+                                <td>j<strong>ue</strong>gu-en</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="otros-block">
+                <div>Otros:</div>
+                <div><em>-ar: acordarse, acostar(se), comprobar, contar, costar,<br>
+                <span style="display: inline-block; margin-left: 1.6rem;">encontrar, probar, recordar, sonar, volar</span></em></div>
+                <div><em>-er: devolver, llover, morder, mover, soler, volver</em></div>
+            </div>
+
+            <!-- Cuadro ATENCIÓN -->
+            <div class="atencion-box">
+                <div class="atencion-badge-row">
+                    <span class="atencion-badge">ATENCIÓN:</span>
+                    <span class="atencion-stripe-1"></span>
+                    <span class="atencion-stripe-2"></span>
+                </div>
+                <div class="atencion-content">
+                    <div>cocer: c<strong>ue</strong>za, c<strong>ue</strong>zas, c<strong>ue</strong>za, c<strong>ue</strong>za, cozamos, cozáis, c<strong>ue</strong>zan, c<strong>ue</strong>zan</div>
+                    <div>Otros: torcer</div>
+                    <div>oler: <strong>hue</strong>la, <strong>hue</strong>las, <strong>hue</strong>la, <strong>hue</strong>la, olamos, oláis, <strong>hue</strong>lan, <strong>hue</strong>lan</div>
+                </div>
+            </div>
+
+            <!-- Bloque medio: o -> ue/u e Imagen 1 -->
+            <div class="mid-split-wrapper">
+                <div>
+                    <div class="vowel-shift-label shift-offset-dormir">
+                        o <span class="arrow-play">▶</span> ue/u
+                    </div>
+                    <table class="conj-table bordered-box">
+                        <thead>
+                            <tr>
+                                <th style="width: 52%;"></th>
+                                <th>dorm-ir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="pronoun-col" style="width: 52%;">(yo)</td>
+                                <td>d<strong>ue</strong>rm-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(tú)</td>
+                                <td>d<strong>ue</strong>rm-as</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(usted)</td>
+                                <td>d<strong>ue</strong>rm-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(él, ella)</td>
+                                <td>d<strong>ue</strong>rm-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(nosotros, nosotras)</td>
+                                <td>d<strong>u</strong>rm-amos</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(vosotros, vosotras)</td>
+                                <td>d<strong>u</strong>rm-áis</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ustedes)</td>
+                                <td>d<strong>ue</strong>rm-an</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ellos, ellas)</td>
+                                <td>d<strong>ue</strong>rm-an</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div style="margin-top: 0.7rem; font-size: 1.05rem;">
+                        Otros: <em>morir</em>
+                    </div>
+                </div>
+
+                <div class="side-image">
+                    <img src="imagen1.jpeg" alt="Buenas noches. ¡Que durmáis bien!">
+                </div>
+            </div>
+        </section>
+
+        <!-- Punto 2: Usos -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>El presente de subjuntivo se usa:</span>
+            </div>
+
+            <!-- Sub-punto 1 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y construcciones que expresan deseos.</span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 75:</strong> Expresar deseos</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em>Estoy muy cansado. <strong>¡Ojalá duerma</strong> bien!</em></div>
+                    <div><em><strong>Espero que podáis</strong> venir a mi fiesta.</em></div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 2 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan probabilidad.</span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 76:</strong> Expresar probabilidad (1)</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em>Raúl está bastante mejor. <strong>Tal vez pueda</strong> jugar el domingo.</em></div>
+                    <div><em>Alberto está muy enfermo. <strong>Puede que</strong> se <strong>muera</strong>.</em></div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 3 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan diversos sentimientos.</span>
+                </div>
+                <div style="margin-bottom: 0.4rem;">
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 78:</strong> Expresar emociones y sentimientos</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em>No <strong>me gusta</strong> que Arturo <strong>vuelva</strong> tarde.</em></div>
+                    <div><em>A Víctor <strong>le asombra que durmamos</strong> tanto.</em></div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 4 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span>
+                        <span class="dash-mark">–</span> con expresiones que sirven para valorar acciones o situaciones: <em>es bueno/malo que, es lógico que, me parece bien/mal que...</em>
+                        <span class="unit-ref" style="margin-left: 0.4rem;">
+                            <span class="unit-triangle"></span>
+                            <span class="unit-bar"><strong>UNIDAD 79:</strong> Expresar valoraciones</span>
+                            <span class="unit-accent-1"></span>
+                            <span class="unit-accent-2"></span>
+                        </span>
+                    </span>
+                </div>
+                <div class="example-single">
+                    <em><strong>Es bueno que llueva</strong>. El campo lo necesita.</em>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' && (event.target.tagName === 'INPUT' || event.target.tagName === 'SELECT')) {
+                event.preventDefault();
+                const inputs = Array.from(document.querySelectorAll('input:not([disabled]), select:not([disabled])'));
+                const index = inputs.indexOf(event.target);
+                if (index > -1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

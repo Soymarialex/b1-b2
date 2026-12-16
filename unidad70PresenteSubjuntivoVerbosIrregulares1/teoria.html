@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>70 - quiera, pida | Presente subjuntivo: verbos irregulares (1)</title>
+    <link rel="stylesheet" href="styles.css?v=1.0">
+    <style>
+        :root {
+            --primary-pink: #FF79AC;
+            --secondary-pink: #FFB3D1;
+            --light-pink-bg: #FFF5F9;
+            --text-black: #121118;
+            --bg-white: #FFFFFF;
+            --divider-gray: #E0E0E0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-white);
+            color: var(--text-black);
+            font-family: 'Platform Medium', 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 2.5rem;
+        }
+
+        /* Cabecera de Lección */
+        .lesson-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--divider-gray);
+        }
+
+        .lesson-number-box {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-size: 3rem;
+            font-weight: bold;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            line-height: 1.1;
+            text-align: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .lesson-number-box::after {
+            content: '';
+            display: block;
+            height: 6px;
+            background-color: var(--secondary-pink);
+            margin-top: 8px;
+            border-radius: 2px;
+        }
+
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            font-style: italic;
+            color: var(--text-black);
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: normal;
+            color: var(--primary-pink);
+            line-height: 1.25;
+            border-bottom: none;
+        }
+
+        /* Viñetas Principales */
+        .bullet-section {
+            margin-bottom: 1.8rem;
+        }
+
+        .bullet-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .bullet-circle {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        /* Bloque Superior de Tablas (e -> ie / e -> ie/i) */
+        .top-tables-wrapper {
+            display: grid;
+            grid-template-columns: 1.75fr 1fr;
+            gap: 2rem;
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+            align-items: start;
+        }
+
+        .vowel-shift-label {
+            font-weight: bold;
+            margin-bottom: 0.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .vowel-shift-label .arrow-play {
+            color: var(--primary-pink);
+            font-size: 0.8rem;
+        }
+
+        .shift-offset {
+            margin-left: 36%;
+        }
+
+        table.conj-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1.05rem;
+        }
+
+        table.conj-table th {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            padding: 0.4rem 0.8rem;
+            text-align: center;
+        }
+
+        table.conj-table th:first-child {
+            background-color: transparent;
+        }
+
+        table.conj-table td {
+            padding: 0.28rem 0.8rem;
+            border-right: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table td:last-child {
+            border-right: none;
+        }
+
+        table.conj-table.bordered-box td:last-child {
+            border-right: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table.bordered-box tr:last-child td:not(.pronoun-col) {
+            border-bottom: 1px solid var(--primary-pink);
+        }
+
+        table.conj-table td.pronoun-col {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            border-right: none;
+            width: 36%;
+        }
+
+        .otros-block {
+            margin-top: 0.7rem;
+            font-size: 1.05rem;
+            line-height: 1.55;
+        }
+
+        /* Bloque Medio (e -> i y ATENCIÓN) */
+        .mid-tables-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.65fr;
+            gap: 1.2rem;
+            margin-left: 1.5rem;
+            margin-bottom: 0.7rem;
+            align-items: end;
+        }
+
+        /* Cuadro ATENCIÓN */
+        .atencion-box {
+            width: 100%;
+        }
+
+        .atencion-badge-row {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .atencion-badge {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            font-size: 0.9rem;
+            padding: 0.2rem 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+        }
+
+        .atencion-stripe-1 {
+            width: 8px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-stripe-2 {
+            width: 4px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+        }
+
+        .atencion-content {
+            background-color: var(--light-pink-bg);
+            border: 1px solid var(--primary-pink);
+            border-left: 4px solid var(--primary-pink);
+            padding: 0.9rem 1.2rem;
+            font-size: 1.02rem;
+            line-height: 1.55;
+        }
+
+        .atencion-group {
+            margin-bottom: 0.7rem;
+        }
+
+        .atencion-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .atencion-verb-grid {
+            display: grid;
+            grid-template-columns: 110px 65px repeat(4, 1fr);
+            gap: 0.3rem;
+            margin-top: 0.2rem;
+        }
+
+        .otros-full {
+            margin-left: 1.5rem;
+            margin-bottom: 1.6rem;
+        }
+
+        /* Sub-puntos de usos */
+        .sub-point {
+            margin-left: 1.5rem;
+            margin-bottom: 1.1rem;
+        }
+
+        .sub-point-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .dash-mark {
+            font-weight: bold;
+            color: var(--text-black);
+            margin-right: 0.3rem;
+        }
+
+        .examples-two-col {
+            margin-left: 1.6rem;
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 1.5rem;
+        }
+
+        .example-single {
+            margin-left: 1.6rem;
+            margin-top: 0.25rem;
+        }
+
+        /* Referencias de Unidades */
+        .unit-ref {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            vertical-align: middle;
+        }
+
+        .unit-triangle {
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 9px solid var(--primary-pink);
+            flex-shrink: 0;
+        }
+
+        .unit-bar {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            font-size: 0.9rem;
+            padding: 0.15rem 0.9rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .unit-bar strong {
+            font-weight: bold;
+            margin-right: 0.25rem;
+        }
+
+        .unit-accent-1 {
+            width: 6px;
+            height: 24px;
+            background-color: var(--primary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        .unit-accent-2 {
+            width: 22px;
+            height: 24px;
+            background-color: var(--secondary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        /* Caja Final Múltiples Unidades */
+        .multi-unit-footer {
+            display: flex;
+            align-items: stretch;
+            gap: 6px;
+            margin-left: 1.5rem;
+            margin-top: 1.2rem;
+        }
+
+        .multi-unit-footer .unit-triangle {
+            margin-top: 6px;
+        }
+
+        .multi-unit-bar {
+            background-color: var(--secondary-pink);
+            color: var(--text-black);
+            font-size: 0.88rem;
+            padding: 0.45rem 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1.45fr 1fr;
+            gap: 0.4rem 1.2rem;
+            width: 100%;
+            line-height: 1.45;
+        }
+
+        .multi-unit-accent-1 {
+            width: 7px;
+            background-color: var(--primary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        .multi-unit-accent-2 {
+            width: 26px;
+            background-color: var(--secondary-pink);
+            margin-left: -3px;
+            flex-shrink: 0;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .lesson-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+            .top-tables-wrapper,
+            .mid-tables-wrapper,
+            .examples-two-col {
+                grid-template-columns: 1fr;
+                margin-left: 0;
+            }
+            .shift-offset {
+                margin-left: 0;
+            }
+            .atencion-verb-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .multi-unit-footer {
+                margin-left: 0;
+            }
+            .multi-unit-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="lesson-header">
+            <div class="lesson-number-box">70</div>
+            <div class="header-titles">
+                <h1>quiera, pida</h1>
+                <h2>Presente subjuntivo: verbos irregulares (1)</h2>
+            </div>
+        </header>
+
+        <!-- Punto 1: Formación -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>Formación del presente de subjuntivo: verbos irregulares (1)</span>
+            </div>
+
+            <!-- Bloque superior: e -> ie y e -> ie/i -->
+            <div class="top-tables-wrapper">
+                <div>
+                    <div class="vowel-shift-label shift-offset">
+                        e <span class="arrow-play">▶</span> ie
+                    </div>
+                    <table class="conj-table">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>cerr-ar</th>
+                                <th>quer-er</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="pronoun-col">(yo)</td>
+                                <td>c<strong>ie</strong>rr-e</td>
+                                <td>qu<strong>ie</strong>r-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(tú)</td>
+                                <td>c<strong>ie</strong>rr-es</td>
+                                <td>qu<strong>ie</strong>r-as</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(usted)</td>
+                                <td>c<strong>ie</strong>rr-e</td>
+                                <td>qu<strong>ie</strong>r-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(él, ella)</td>
+                                <td>c<strong>ie</strong>rr-e</td>
+                                <td>qu<strong>ie</strong>r-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(nosotros, nosotras)</td>
+                                <td>cerr-emos</td>
+                                <td>quer-amos</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(vosotros, vosotras)</td>
+                                <td>cerr-éis</td>
+                                <td>quer-áis</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ustedes)</td>
+                                <td>c<strong>ie</strong>rr-en</td>
+                                <td>qu<strong>ie</strong>r-an</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ellos, ellas)</td>
+                                <td>c<strong>ie</strong>rr-en</td>
+                                <td>qu<strong>ie</strong>r-an</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="otros-block">
+                        <div>Otros:</div>
+                        <div><strong>-ar:</strong> <em>calentar, comenzar, despertar(se), empezar, merendar, pensar, regar, recomendar, fregar, gobernar</em></div>
+                        <div><strong>-er:</strong> <em>defender, entender, perder</em></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="vowel-shift-label">
+                        e <span class="arrow-play">▶</span> ie/i
+                    </div>
+                    <table class="conj-table bordered-box">
+                        <thead>
+                            <tr>
+                                <th style="background-color: var(--primary-pink);">sent-ir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-a</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-as</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-a</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-a</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>i</strong>nt-amos</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>i</strong>nt-áis</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-an</td>
+                            </tr>
+                            <tr>
+                                <td>s<strong>ie</strong>nt-an</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="otros-block">
+                        <div>Otros:</div>
+                        <div><em>divertir(se), herir, mentir, preferir</em></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloque medio: e -> i y ATENCIÓN -->
+            <div class="mid-tables-wrapper">
+                <div>
+                    <div class="vowel-shift-label" style="margin-left: 62%;">
+                        e <span class="arrow-play">▶</span> i
+                    </div>
+                    <table class="conj-table bordered-box">
+                        <thead>
+                            <tr>
+                                <th style="width: 62%;"></th>
+                                <th>ped-ir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="pronoun-col" style="width: 62%;">(yo)</td>
+                                <td>p<strong>i</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(tú)</td>
+                                <td>p<strong>i</strong>d-as</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(usted)</td>
+                                <td>p<strong>i</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(él, ella)</td>
+                                <td>p<strong>i</strong>d-a</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(nosotros, nosotras)</td>
+                                <td>p<strong>i</strong>d-amos</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(vosotros, vosotras)</td>
+                                <td>p<strong>i</strong>d-áis</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ustedes)</td>
+                                <td>p<strong>i</strong>d-an</td>
+                            </tr>
+                            <tr>
+                                <td class="pronoun-col">(ellos, ellas)</td>
+                                <td>p<strong>i</strong>d-an</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Cuadro ATENCIÓN -->
+                <div class="atencion-box">
+                    <div class="atencion-badge-row">
+                        <span class="atencion-badge">ATENCIÓN:</span>
+                        <span class="atencion-stripe-1"></span>
+                        <span class="atencion-stripe-2"></span>
+                    </div>
+                    <div class="atencion-content">
+                        <div class="atencion-group">
+                            <div>Verbos en <strong>-gir</strong> →</div>
+                            <div class="atencion-verb-grid">
+                                <div></div>
+                                <div>elegir:</div>
+                                <div>eli<strong>j</strong>a</div>
+                                <div>eli<strong>j</strong>as</div>
+                                <div>eli<strong>j</strong>a</div>
+                                <div>eli<strong>j</strong>a</div>
+                                <div></div>
+                                <div></div>
+                                <div>eli<strong>j</strong>amos</div>
+                                <div>eli<strong>j</strong>áis</div>
+                                <div>eli<strong>j</strong>an</div>
+                                <div>eli<strong>j</strong>an</div>
+                            </div>
+                        </div>
+                        <div class="atencion-group">
+                            <div>Verbos en <strong>-guir</strong> →</div>
+                            <div class="atencion-verb-grid">
+                                <div></div>
+                                <div>seguir:</div>
+                                <div>si<strong>g</strong>a</div>
+                                <div>si<strong>g</strong>as</div>
+                                <div>si<strong>g</strong>a</div>
+                                <div>si<strong>g</strong>a</div>
+                                <div></div>
+                                <div></div>
+                                <div>si<strong>g</strong>amos</div>
+                                <div>si<strong>g</strong>áis</div>
+                                <div>si<strong>g</strong>an</div>
+                                <div>si<strong>g</strong>an</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="otros-full">
+                Otros: <em>conseguir, corregir, despedir, freír, impedir, medir, reír, repetir, seguir, servir, sonreír</em>
+            </div>
+        </section>
+
+        <!-- Punto 2: Usos -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>El presente de subjuntivo se usa:</span>
+            </div>
+
+            <!-- Sub-punto 1 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y construcciones que expresan deseos.</span>
+                    <span class="unit-ref" style="margin-left: auto;">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 75:</strong> Expresar deseos</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em><strong>¡Que</strong> os <strong>divirtáis!</strong></em></div>
+                    <div><em>Espero que <strong>empiece</strong> pronto el concierto.</em></div>
+                </div>
+                <div class="example-single">
+                    <em><strong>¡Ojalá consigáis</strong> aprobar!</em>
+                </div>
+            </div>
+
+            <!-- Sub-punto 2 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan probabilidad o duda.</span>
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 76:</strong> Expresar probabilidad (1)</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em><strong>Quizá</strong> te <strong>sientas</strong> mejor después de comer algo.</em></div>
+                    <div><em>–Me ha llamado Vicente. <strong>–Puede que quiera</strong> algo de ti.</em></div>
+                </div>
+            </div>
+
+            <!-- Sub-punto 3 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con algunos verbos y expresiones que expresan diversos sentimientos.</span>
+                </div>
+                <div class="examples-two-col">
+                    <div><em>No <strong>me gusta</strong> que Arturo <strong>pida</strong> dinero a nadie.</em></div>
+                    <div><em><strong>Me agrada que quieras</strong> estudiar Medicina.</em></div>
+                </div>
+                <div style="margin-top: 0.45rem;">
+                    <span class="unit-ref">
+                        <span class="unit-triangle"></span>
+                        <span class="unit-bar"><strong>UNIDAD 78:</strong> Expresar emociones y sentimientos</span>
+                        <span class="unit-accent-1"></span>
+                        <span class="unit-accent-2"></span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Sub-punto 4 -->
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span><span class="dash-mark">–</span> con expresiones que sirven para valorar acciones o situaciones: <em>me parece bien/mal que, es lógico que...</em></span>
+                </div>
+                <div class="example-single">
+                    <div><em><strong>Es lógico que</strong> Silvia no <strong>quiera</strong> ver a Carlos. Es muy maleducado.</em></div>
+                    <div><em><strong>Me parece bien que prefieras</strong> comer ahora. A mí también me gusta comer temprano.</em></div>
+                </div>
+            </div>
+
+            <!-- Barra Inferior Múltiple de Unidades -->
+            <div class="multi-unit-footer">
+                <span class="unit-triangle"></span>
+                <div class="multi-unit-bar">
+                    <div><strong>UNIDAD 79:</strong> Expresar valoraciones</div>
+                    <div><strong>UNIDAD 80:</strong> Contraste entre indicativo y subjuntivo</div>
+                    <div><strong>UNIDAD 85:</strong> Estilo indirecto (3)</div>
+                    <div><strong>UNIDAD 107:</strong> Oraciones finales</div>
+                    <div><strong>UNIDAD 103:</strong> Oraciones temporales (1)</div>
+                    <div><strong>UNIDAD 112:</strong> Oraciones concesivas</div>
+                </div>
+                <span class="multi-unit-accent-1"></span>
+                <span class="multi-unit-accent-2"></span>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' && (event.target.tagName === 'INPUT' || event.target.tagName === 'SELECT')) {
+                event.preventDefault();
+                const inputs = Array.from(document.querySelectorAll('input:not([disabled]), select:not([disabled])'));
+                const index = inputs.indexOf(event.target);
+                if (index > -1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

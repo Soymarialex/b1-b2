@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            outline: none !important;
+        }
+
+        *:focus {
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
+        body {
+            background-color: #FFFFFF;
+            color: #121118;
+            font-family: 'Platform Medium', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            letter-spacing: normal;
+            word-spacing: normal;
+        }
+
+        /* Contenedor Principal */
+        .main-container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Título Principal */
+        h1.page-title {
+            font-size: 2.3rem;
+            font-weight: bold;
+            color: #FF79AC;
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        /* Encabezados de Actividad (.exercise-header) */
+        .exercise-header {
+            display: flex;
+            align-items: baseline;
+            border-bottom: 2px solid #FF79AC;
+            padding-bottom: 4px;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+        .exercise-number {
+            color: #FF79AC;
+            font-size: 1.9rem;
+            font-weight: bold;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .exercise-instruction {
+            color: #121118;
+            font-size: 1.5rem;
+            font-weight: bold;
+            line-height: 1.3;
+            text-align: left;
+            word-spacing: normal;
+            letter-spacing: normal;
+        }
+
+        /* Listas e ítems */
+        .exercise-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .exercise-item {
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            text-align: left;
+            letter-spacing: normal;
+            word-spacing: normal;
+        }
+
+        /* Campos de completación (Inputs) */
+        input.fill-input {
+            border: none;
+            border-bottom: 2px solid #999999;
+            background: transparent;
+            text-align: center;
+            font-family: inherit;
+            font-size: 1.05rem;
+            color: #121118;
+            padding: 2px 6px;
+            transition: background-color 0.25s ease, border-color 0.25s ease;
+            display: inline-block;
+        }
+
+        input.fill-input:focus {
+            border-bottom-color: #FF79AC;
+        }
+
+        input.fill-input.correct {
+            background-color: #D4EDDA !important;
+            border-bottom-color: #28A745 !important;
+        }
+
+        input.fill-input.incorrect {
+            background-color: #F8D7DA !important;
+            border-bottom-color: #DC3545 !important;
+        }
+
+        /* Tamaños de inputs */
+        .w-sm { width: 135px; }
+        .w-md { width: 175px; }
+
+        /* Inputs inline largos para el ejercicio 70.3 */
+        #exercise-70-3 input.fill-input.inline-sentence {
+            display: inline-block;
+            width: auto;
+            min-width: 310px;
+            max-width: 100%;
+            margin-left: 8px;
+            text-align: left;
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+
+        /* Botón y Panel de Respuestas Correctas */
+        .answers-toggle-container {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .btn-answers {
+            background-color: #FFB3D1;
+            color: #121118;
+            border: none;
+            border-bottom: 3px solid #FF79AC;
+            border-radius: 5px;
+            padding: 10px 24px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.1s ease, background-color 0.2s ease;
+        }
+
+        .btn-answers:hover {
+            background-color: #FFA2C7;
+        }
+
+        .btn-answers:active {
+            transform: translateY(2px);
+        }
+
+        .answers-panel {
+            display: none;
+            margin-top: 25px;
+            background-color: #F9F9F9;
+            border-radius: 8px;
+            padding: 15px;
+            border: 1px solid #FFB3D1;
+        }
+
+        .answers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .answer-col-title {
+            color: #FF79AC;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #FF79AC;
+            padding-bottom: 4px;
+        }
+
+        .answer-list {
+            list-style: none;
+            padding: 0;
+            font-size: 0.95rem;
+        }
+
+        .answer-list li {
+            margin-bottom: 6px;
+            line-height: 1.45;
+        }
+
+        .answer-num {
+            color: #FF79AC;
+            font-weight: bold;
+            margin-right: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .exercise-header {
+                flex-wrap: wrap;
+            }
+            .exercise-number {
+                font-size: 1.6rem;
+            }
+            .exercise-instruction {
+                font-size: 1.25rem;
+            }
+            input.fill-input {
+                max-width: 100%;
+            }
+            #exercise-70-3 input.fill-input.inline-sentence {
+                min-width: 220px;
+                margin-left: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <h1 class="page-title">Ejercicios</h1>
+
+        <!-- EJERCICIO 70.1 -->
+        <div class="exercise-header">
+            <span class="exercise-number">70.1</span>
+            <span class="exercise-instruction">Complete con los verbos entre paréntesis en presente de subjuntivo.</span>
+        </div>
+
+        <div class="exercise-list">
+            <div class="exercise-item">
+                1. Rita quiere que de noche siempre (<em>yo, cerrar</em>) <input type="text" class="fill-input w-sm" data-ans="cierre"> la puerta con llave.
+            </div>
+            <div class="exercise-item">
+                2. Espero que Arturo no (<em>perder</em>) <input type="text" class="fill-input w-sm" data-ans="pierda"> esta partida.
+            </div>
+            <div class="exercise-item">
+                3. ¡Ojalá (<em>ellos, divertirse</em>) <input type="text" class="fill-input w-md" data-ans="se diviertan"> en las vacaciones! Lo necesitan.
+            </div>
+            <div class="exercise-item">
+                4. ¡Que te (<em>ir</em>) <input type="text" class="fill-input w-sm" data-ans="vaya"> bien en tu nuevo empleo, Nuria!
+            </div>
+            <div class="exercise-item">
+                5. Espero que (<em>usted, entender</em>) <input type="text" class="fill-input w-sm" data-ans="entienda"> las instrucciones. Es muy fácil.
+            </div>
+            <div class="exercise-item">
+                6. ¡Ojalá no (<em>aparecer</em>) <input type="text" class="fill-input w-sm" data-ans="aparezcan"> los López por la cena! Son muy aburridos.
+            </div>
+            <div class="exercise-item">
+                7. Quiero que Raúl me (<em>conseguir</em>) <input type="text" class="fill-input w-sm" data-ans="consiga"> entradas para su próximo concierto.
+            </div>
+            <div class="exercise-item">
+                8. ¡Ojalá no me (<em>pedir</em>) <input type="text" class="fill-input w-sm" data-ans="pida"> Mariela el coche para el fin de semana!
+            </div>
+            <div class="exercise-item">
+                9. ¡Que (<em>divertirse</em>) <input type="text" class="fill-input w-md" data-ans="te diviertas"> con tus amigos en la excursión, Víctor!
+            </div>
+            <div class="exercise-item">
+                10. Me he presentado a delegado de la clase. Espero que me (<em>elegir</em>) <input type="text" class="fill-input w-sm" data-ans="elijan">.
+            </div>
+            <div class="exercise-item">
+                11. Estoy aburrido. ¡Ojalá (<em>empezar</em>) <input type="text" class="fill-input w-sm" data-ans="empiece"> pronto la película!
+            </div>
+            <div class="exercise-item">
+                12. No quiero ponerme ese sombrero. No quiero que (<em>reírse</em>) <input type="text" class="fill-input w-sm" data-ans="se rían"> de mí.
+            </div>
+        </div>
+
+        <!-- EJERCICIO 70.2 -->
+        <div class="exercise-header">
+            <span class="exercise-number">70.2</span>
+            <span class="exercise-instruction">Complete los diálogos con los verbos adecuados en presente de subjuntivo.</span>
+        </div>
+
+        <div class="exercise-list">
+            <div class="exercise-item">
+                1. –¿Han conseguido la beca de estudios? –No, pero quizá la <input type="text" class="fill-input w-sm" data-ans="consigan"> el año que viene.
+            </div>
+            <div class="exercise-item">
+                2. –¿Cuánto mide Mario? –No sé, pero puede que <input type="text" class="fill-input w-sm" data-ans="mida"> un metro noventa. Es altísimo.
+            </div>
+            <div class="exercise-item">
+                3. –¿Vas a seguir trabajando? –Ahora no, pero quizá <input type="text" class="fill-input w-sm" data-ans="siga|trabaje"> esta tarde.
+            </div>
+            <div class="exercise-item">
+                4. –¿Habla español Filippo? –No, pero es probable que lo (<em>entender</em>) <input type="text" class="fill-input w-sm" data-ans="entienda">. Es italiano.
+            </div>
+            <div class="exercise-item">
+                5. –¿Te sirve este diccionario? –A mí, no, pero quizá le <input type="text" class="fill-input w-sm" data-ans="sirva"> a Marcos. Estudia alemán.
+            </div>
+        </div>
+
+        <!-- EJERCICIO 70.3 -->
+        <div class="exercise-header">
+            <span class="exercise-number">70.3</span>
+            <span class="exercise-instruction">Una las dos frases con <em>que</em>. Haga los cambios necesarios.</span>
+        </div>
+
+        <div class="exercise-list" id="exercise-70-3">
+            <div class="exercise-item">
+                1. César quiere estudiar Bellas Artes. Me parece bien.<input type="text" class="fill-input inline-sentence" data-ans="Me parece bien que César quiera estudiar Bellas Artes">
+            </div>
+            <div class="exercise-item">
+                2. La película de esta noche empieza muy tarde. Me parece mal.<input type="text" class="fill-input inline-sentence" data-ans="Me parece mal que la película de esta noche empiece tan tarde|Me parece mal que la película de esta noche empiece muy tarde">
+            </div>
+            <div class="exercise-item">
+                3. Hoy cierran las tiendas; es fiesta. Es lógico.<input type="text" class="fill-input inline-sentence" data-ans="Es lógico que hoy cierren las tiendas; es fiesta|Es lógico que hoy cierren las tiendas">
+            </div>
+            <div class="exercise-item">
+                4. Quieren salir pronto de viaje por el calor. Es lógico.<input type="text" class="fill-input inline-sentence" data-ans="Es lógico que quieran salir pronto de viaje por el calor">
+            </div>
+            <div class="exercise-item">
+                5. Lola sonríe mucho. Me gusta.<input type="text" class="fill-input inline-sentence" data-ans="Me gusta que Lola sonría tanto|Me gusta que Lola sonría mucho">
+            </div>
+            <div class="exercise-item">
+                6. No quieres madrugar el domingo. Es natural.<input type="text" class="fill-input inline-sentence" data-ans="Es natural que no quieras madrugar el domingo">
+            </div>
+            <div class="exercise-item">
+                7. Tania friega siempre los platos. Me parece mal.<input type="text" class="fill-input inline-sentence" data-ans="Me parece mal que Tania friegue siempre los platos">
+            </div>
+            <div class="exercise-item">
+                8. Agustín pierde el móvil a menudo. No es lógico.<input type="text" class="fill-input inline-sentence" data-ans="No es lógico que Agustín pierda el móvil a menudo">
+            </div>
+            <div class="exercise-item">
+                9. La clase empieza siempre a su hora. Me gusta.<input type="text" class="fill-input inline-sentence" data-ans="Me gusta que la clase empiece siempre a su hora">
+            </div>
+            <div class="exercise-item">
+                10. Félix consigue siempre lo que quiere. No es normal.<input type="text" class="fill-input inline-sentence" data-ans="No es normal que Félix consiga siempre lo que quiere">
+            </div>
+            <div class="exercise-item">
+                11. Luis y Pili prefieren este restaurante; es buenísimo. Es lógico.<input type="text" class="fill-input inline-sentence" data-ans="Es lógico que Luis y Pili prefieran este restaurante; es buenísimo|Es lógico que Luis y Pili prefieran este restaurante">
+            </div>
+            <div class="exercise-item">
+                12. Ustedes piensan mucho en sus amigos. Me parece bien.<input type="text" class="fill-input inline-sentence" data-ans="Me parece bien que ustedes piensen tanto en sus amigos|Me parece bien que ustedes piensen mucho en sus amigos">
+            </div>
+            <div class="exercise-item">
+                13. Puri sigue fumando. Tose mucho. No es normal.<input type="text" class="fill-input inline-sentence" data-ans="No es normal que Puri siga fumando. Tose mucho|No es normal que Puri siga fumando">
+            </div>
+            <div class="exercise-item">
+                14. Arturo elige siempre la película. Me parece mal.<input type="text" class="fill-input inline-sentence" data-ans="Me parece mal que Arturo elija siempre la película">
+            </div>
+            <div class="exercise-item">
+                15. Me mientes. No me gusta.<input type="text" class="fill-input inline-sentence" data-ans="No me gusta que me mientas">
+            </div>
+        </div>
+
+        <!-- EJERCICIO 70.4 -->
+        <div class="exercise-header">
+            <span class="exercise-number">70.4</span>
+            <span class="exercise-instruction">Complete las respuestas con los verbos adecuados en presente de subjuntivo.</span>
+        </div>
+
+        <div class="exercise-list">
+            <div class="exercise-item">
+                1. –¿Frío el pescado ya? –Es mejor que lo <input type="text" class="fill-input w-sm" data-ans="frías"> cuando llegue Leo.
+            </div>
+            <div class="exercise-item">
+                2. –¿Por qué queréis salir todos los días? –Es lógico que <input type="text" class="fill-input w-sm" data-ans="queramos"> salir todos los días. Somos jóvenes.
+            </div>
+            <div class="exercise-item">
+                3. –¿De qué se ríen tus amigos? –No sé. Puede que <input type="text" class="fill-input w-sm" data-ans="se rían"> de mí.
+            </div>
+            <div class="exercise-item">
+                4. –¿Por qué no le pedimos dinero a Fran? –No me gusta que <input type="text" class="fill-input w-md" data-ans="le pidamos| le pidan"> dinero a nadie.
+            </div>
+            <div class="exercise-item">
+                5. –¿Por qué no corriges ahora los ejercicios? –Ahora no puedo. Quizá los <input type="text" class="fill-input w-sm" data-ans="corrija"> luego.
+            </div>
+            <div class="exercise-item">
+                6. –¿Friego yo los platos? –No. Tú no. No es lógico que los <input type="text" class="fill-input w-sm" data-ans="friegues"> tú todos los días. Que los <input type="text" class="fill-input w-sm" data-ans="friegue"> Joaquín.
+            </div>
+            <div class="exercise-item">
+                7. –¿Por qué no despiertas a Jorge? –Porque no le gusta que yo lo <input type="text" class="fill-input w-sm" data-ans="despierte"> tan pronto. Anoche se acostó tarde.
+            </div>
+            <div class="exercise-item">
+                8. –¿Empezamos ya la tarta? –No. No me parece bien que <input type="text" class="fill-input w-sm" data-ans="empecéis| empecemos| empiecen"> la tarta sin los demás.
+            </div>
+            <div class="exercise-item">
+                9. –No me siento bien. –Es normal que no te <input type="text" class="fill-input w-sm" data-ans="sientas"> bien. Has comido demasiado.
+            </div>
+        </div>
+
+        <!-- Botón de Respuestas Correctas -->
+        <div class="answers-toggle-container">
+            <button type="button" class="btn-answers" id="toggleAnswersBtn">Respuestas correctas</button>
+        </div>
+
+        <!-- Panel de Respuestas Correctas -->
+        <div class="answers-panel" id="answersPanel">
+            <div class="answers-grid">
+                <div>
+                    <div class="answer-col-title">70.1</div>
+                    <ul class="answer-list">
+                        <li><span class="answer-num">1.</span> cierre.</li>
+                        <li><span class="answer-num">2.</span> pierda.</li>
+                        <li><span class="answer-num">3.</span> se diviertan.</li>
+                        <li><span class="answer-num">4.</span> vaya.</li>
+                        <li><span class="answer-num">5.</span> entienda.</li>
+                        <li><span class="answer-num">6.</span> aparezcan.</li>
+                        <li><span class="answer-num">7.</span> consiga.</li>
+                        <li><span class="answer-num">8.</span> pida.</li>
+                        <li><span class="answer-num">9.</span> te diviertas.</li>
+                        <li><span class="answer-num">10.</span> elijan.</li>
+                        <li><span class="answer-num">11.</span> empiece.</li>
+                        <li><span class="answer-num">12.</span> se rían.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="answer-col-title">70.2</div>
+                    <ul class="answer-list">
+                        <li><span class="answer-num">1.</span> consigan.</li>
+                        <li><span class="answer-num">2.</span> mida.</li>
+                        <li><span class="answer-num">3.</span> siga / trabaje.</li>
+                        <li><span class="answer-num">4.</span> entienda.</li>
+                        <li><span class="answer-num">5.</span> sirva.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="answer-col-title">70.3</div>
+                    <ul class="answer-list">
+                        <li><span class="answer-num">1.</span> Me parece bien que César quiera estudiar Bellas Artes.</li>
+                        <li><span class="answer-num">2.</span> Me parece mal que la película de esta noche empiece tan tarde.</li>
+                        <li><span class="answer-num">3.</span> Es lógico que hoy cierren las tiendas; es fiesta.</li>
+                        <li><span class="answer-num">4.</span> Es lógico que quieran salir pronto de viaje por el calor.</li>
+                        <li><span class="answer-num">5.</span> Me gusta que Lola sonría tanto.</li>
+                        <li><span class="answer-num">6.</span> Es natural que no quieras madrugar el domingo.</li>
+                        <li><span class="answer-num">7.</span> Me parece mal que Tania friegue siempre los platos.</li>
+                        <li><span class="answer-num">8.</span> No es lógico que Agustín pierda el móvil a menudo.</li>
+                        <li><span class="answer-num">9.</span> Me gusta que la clase empiece siempre a su hora.</li>
+                        <li><span class="answer-num">10.</span> No es normal que Félix consiga siempre lo que quiere.</li>
+                        <li><span class="answer-num">11.</span> Es lógico que Luis y Pili prefieran este restaurante; es buenísimo.</li>
+                        <li><span class="answer-num">12.</span> Me parece bien que ustedes piensen tanto en sus amigos.</li>
+                        <li><span class="answer-num">13.</span> No es normal que Puri siga fumando. Tose mucho.</li>
+                        <li><span class="answer-num">14.</span> Me parece mal que Arturo elija siempre la película.</li>
+                        <li><span class="answer-num">15.</span> No me gusta que me mientas.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="answer-col-title">70.4</div>
+                    <ul class="answer-list">
+                        <li><span class="answer-num">1.</span> frías.</li>
+                        <li><span class="answer-num">2.</span> queramos.</li>
+                        <li><span class="answer-num">3.</span> se rían.</li>
+                        <li><span class="answer-num">4.</span> (le) pidamos - pidan.</li>
+                        <li><span class="answer-num">5.</span> corrija.</li>
+                        <li><span class="answer-num">6.</span> friegues; friegue.</li>
+                        <li><span class="answer-num">7.</span> despierte.</li>
+                        <li><span class="answer-num">8.</span> empecéis - empecemos - empiecen.</li>
+                        <li><span class="answer-num">9.</span> sientas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = Array.from(document.querySelectorAll('input.fill-input'));
+            const toggleBtn = document.getElementById('toggleAnswersBtn');
+            const answersPanel = document.getElementById('answersPanel');
+
+            // Normalización exacta de espacios
+            function normalizeText(text) {
+                return text.trim().replace(/\s+/g, ' ');
+            }
+
+            // Normalización flexible (ignora tildes, mayúsculas y puntuación)
+            function simplifyText(text) {
+                return text.trim()
+                    .toLowerCase()
+                    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+                    .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()¡!¿?]/g, "")
+                    .replace(/\s+/g, ' ');
+            }
+
+            // Validar un input individual
+            function validateInput(input) {
+                const rawVal = input.value;
+                const userVal = normalizeText(rawVal);
+                const dataAns = input.getAttribute('data-ans');
+                if (!dataAns) return;
+
+                const acceptedAnswers = dataAns.split('|').map(normalizeText);
+                const simplifiedAccepted = dataAns.split('|').map(simplifyText);
+                const simplifiedUser = simplifyText(rawVal);
+
+                if (userVal === '') {
+                    input.classList.remove('correct', 'incorrect');
+                    return;
+                }
+
+                if (acceptedAnswers.includes(userVal) || simplifiedAccepted.includes(simplifiedUser)) {
+                    input.classList.add('correct');
+                    input.classList.remove('incorrect');
+                } else {
+                    input.classList.add('incorrect');
+                    input.classList.remove('correct');
+                }
+            }
+
+            // Configuración de event listeners para inputs
+            inputs.forEach((input, index) => {
+                input.addEventListener('input', function() {
+                    this.classList.remove('correct', 'incorrect');
+                });
+
+                input.addEventListener('blur', function() {
+                    if (this.value !== '') {
+                        validateInput(this);
+                    }
+                });
+
+                input.addEventListener('change', function() {
+                    if (this.value !== '') {
+                        validateInput(this);
+                    }
+                });
+
+                // Salto automático de foco mediante tecla Enter
+                input.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        validateInput(this);
+                        if (index + 1 < inputs.length) {
+                            inputs[index + 1].focus();
+                        }
+                    }
+                });
+            });
+
+            // Toggle para mostrar/ocultar respuestas correctas
+            toggleBtn.addEventListener('click', function() {
+                if (answersPanel.style.display === 'block') {
+                    answersPanel.style.display = 'none';
+                } else {
+                    answersPanel.style.display = 'block';
+                    answersPanel.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
