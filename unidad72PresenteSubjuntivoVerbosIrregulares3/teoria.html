@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>72 - conozca, diga, vaya | Presente subjuntivo: verbos irregulares (3)</title>
+    <link rel="stylesheet" href="styles.css?v=1.0">
+    <style>
+        :root {
+            --primary-pink: #FF79AC;
+            --secondary-pink: #FFB3D1;
+            --light-pink-bg: #FFF5F9;
+            --text-black: #121118;
+            --bg-white: #FFFFFF;
+            --divider-gray: #E0E0E0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-white);
+            color: var(--text-black);
+            font-family: 'Platform Medium', 'Segoe UI', Roboto, Arial, sans-serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 2.5rem;
+        }
+
+        /* Cabecera de Lección */
+        .lesson-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--divider-gray);
+        }
+
+        .lesson-number-box {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-size: 3rem;
+            font-weight: bold;
+            padding: 0.5rem 1.5rem;
+            border-radius: 8px;
+            line-height: 1.1;
+            text-align: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .lesson-number-box::after {
+            content: '';
+            display: block;
+            height: 6px;
+            background-color: var(--secondary-pink);
+            margin-top: 8px;
+            border-radius: 2px;
+        }
+
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            font-style: italic;
+            color: var(--text-black);
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: normal;
+            color: var(--primary-pink);
+            line-height: 1.25;
+            border-bottom: none;
+        }
+
+        /* Viñetas Principales */
+        .bullet-section {
+            margin-bottom: 1.8rem;
+        }
+
+        .bullet-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            margin-bottom: 0.9rem;
+            font-size: 1.1rem;
+        }
+
+        .bullet-circle {
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        /* Contenedor de Tablas de Conjugación */
+        .tables-area {
+            margin-left: 1.5rem;
+        }
+
+        .table-block {
+            margin-bottom: 0.95rem;
+        }
+
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table.conj-grid {
+            width: 100%;
+            min-width: 780px;
+            border-collapse: collapse;
+            font-size: 1rem;
+            border: 1px solid var(--primary-pink);
+        }
+
+        table.conj-grid th {
+            background-color: var(--primary-pink);
+            color: var(--bg-white);
+            font-weight: bold;
+            padding: 0.45rem 0.5rem;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        table.conj-grid td {
+            padding: 0.35rem 0.5rem;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        table.conj-grid td:first-child {
+            text-align: left;
+            padding-left: 0.7rem;
+            width: 12%;
+        }
+
+        table.conj-grid tr.row-pink td {
+            background-color: var(--secondary-pink);
+        }
+
+        table.conj-grid tr.row-white td {
+            background-color: var(--bg-white);
+        }
+
+        .otros-line {
+            margin-top: 0.35rem;
+            margin-bottom: 0.95rem;
+            font-size: 1.05rem;
+        }
+
+        /* Sub-puntos y Ejemplos */
+        .sub-point {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .sub-point-header {
+            margin-bottom: 0.25rem;
+        }
+
+        .dash-mark {
+            font-weight: bold;
+            color: var(--text-black);
+            margin-right: 0.3rem;
+        }
+
+        .sub-examples {
+            margin-left: 2.3rem;
+        }
+
+        .extra-note {
+            margin-left: 1.5rem;
+            margin-top: 0.4rem;
+            margin-bottom: 0.25rem;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        strong {
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .lesson-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+            .tables-area,
+            .sub-point,
+            .extra-note {
+                margin-left: 0;
+            }
+            .sub-examples {
+                margin-left: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <header class="lesson-header">
+            <div class="lesson-number-box">72</div>
+            <div class="header-titles">
+                <h1>conozca, diga, vaya</h1>
+                <h2>Presente subjuntivo: verbos irregulares (3)</h2>
+            </div>
+        </header>
+
+        <!-- Punto 1: Formación -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>Formación del presente de subjuntivo: verbos irregulares (3)</span>
+            </div>
+
+            <div class="tables-area">
+                <!-- Tabla 1: conocer -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>(yo)</th>
+                                    <th>(tú)</th>
+                                    <th>(usted)</th>
+                                    <th>(él, ella)</th>
+                                    <th>(nosotros/-as)</th>
+                                    <th>(vosotros/-as)</th>
+                                    <th>(ustedes)</th>
+                                    <th>(ellos, ellas)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> cono<strong>c</strong>er:</td>
+                                    <td>cono<strong>zc</strong>a</td>
+                                    <td>cono<strong>zc</strong>as</td>
+                                    <td>cono<strong>zc</strong>a</td>
+                                    <td>cono<strong>zc</strong>a</td>
+                                    <td>cono<strong>zc</strong>amos</td>
+                                    <td>cono<strong>zc</strong>áis</td>
+                                    <td>cono<strong>zc</strong>an</td>
+                                    <td>cono<strong>zc</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="otros-line">
+                        Otros: <em>conducir, obedecer, parecer, reconocer, traducir</em>
+                    </div>
+                </div>
+
+                <!-- Tabla 2: traer -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-white">
+                                    <td><strong>–</strong> traer:</td>
+                                    <td>tra<strong>ig</strong>a</td>
+                                    <td>tra<strong>ig</strong>as</td>
+                                    <td>tra<strong>ig</strong>a</td>
+                                    <td>tra<strong>ig</strong>a</td>
+                                    <td>tra<strong>ig</strong>amos</td>
+                                    <td>tra<strong>ig</strong>áis</td>
+                                    <td>tra<strong>ig</strong>an</td>
+                                    <td>tra<strong>ig</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="otros-line">
+                        Otros: <em>caer(se)</em>
+                    </div>
+                </div>
+
+                <!-- Tabla 3: decir / hacer -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> decir:</td>
+                                    <td>di<strong>g</strong>a</td>
+                                    <td>di<strong>g</strong>as</td>
+                                    <td>di<strong>g</strong>a</td>
+                                    <td>di<strong>g</strong>a</td>
+                                    <td>di<strong>g</strong>amos</td>
+                                    <td>di<strong>g</strong>áis</td>
+                                    <td>di<strong>g</strong>an</td>
+                                    <td>di<strong>g</strong>an</td>
+                                </tr>
+                                <tr class="row-white">
+                                    <td><strong>–</strong> hacer:</td>
+                                    <td>ha<strong>g</strong>a</td>
+                                    <td>ha<strong>g</strong>as</td>
+                                    <td>ha<strong>g</strong>a</td>
+                                    <td>ha<strong>g</strong>a</td>
+                                    <td>ha<strong>g</strong>amos</td>
+                                    <td>ha<strong>g</strong>áis</td>
+                                    <td>ha<strong>g</strong>an</td>
+                                    <td>ha<strong>g</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 4: oír / poner -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> oír:</td>
+                                    <td>oi<strong>g</strong>a</td>
+                                    <td>oi<strong>g</strong>as</td>
+                                    <td>oi<strong>g</strong>a</td>
+                                    <td>oi<strong>g</strong>a</td>
+                                    <td>oi<strong>g</strong>amos</td>
+                                    <td>oi<strong>g</strong>áis</td>
+                                    <td>oi<strong>g</strong>an</td>
+                                    <td>oi<strong>g</strong>an</td>
+                                </tr>
+                                <tr class="row-white">
+                                    <td><strong>–</strong> poner:</td>
+                                    <td>pon<strong>g</strong>a</td>
+                                    <td>pon<strong>g</strong>as</td>
+                                    <td>pon<strong>g</strong>a</td>
+                                    <td>pon<strong>g</strong>a</td>
+                                    <td>pon<strong>g</strong>amos</td>
+                                    <td>pon<strong>g</strong>áis</td>
+                                    <td>pon<strong>g</strong>an</td>
+                                    <td>pon<strong>g</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 5: tener / venir -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> tener:</td>
+                                    <td>ten<strong>g</strong>a</td>
+                                    <td>ten<strong>g</strong>as</td>
+                                    <td>ten<strong>g</strong>a</td>
+                                    <td>ten<strong>g</strong>a</td>
+                                    <td>ten<strong>g</strong>amos</td>
+                                    <td>ten<strong>g</strong>áis</td>
+                                    <td>ten<strong>g</strong>an</td>
+                                    <td>ten<strong>g</strong>an</td>
+                                </tr>
+                                <tr class="row-white">
+                                    <td><strong>–</strong> venir:</td>
+                                    <td>ven<strong>g</strong>a</td>
+                                    <td>ven<strong>g</strong>as</td>
+                                    <td>ven<strong>g</strong>a</td>
+                                    <td>ven<strong>g</strong>a</td>
+                                    <td>ven<strong>g</strong>amos</td>
+                                    <td>ven<strong>g</strong>áis</td>
+                                    <td>ven<strong>g</strong>an</td>
+                                    <td>ven<strong>g</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 6: salir / huir -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> salir:</td>
+                                    <td>sal<strong>g</strong>a</td>
+                                    <td>sal<strong>g</strong>as</td>
+                                    <td>sal<strong>g</strong>a</td>
+                                    <td>sal<strong>g</strong>a</td>
+                                    <td>sal<strong>g</strong>amos</td>
+                                    <td>sal<strong>g</strong>áis</td>
+                                    <td>sal<strong>g</strong>an</td>
+                                    <td>sal<strong>g</strong>an</td>
+                                </tr>
+                                <tr class="row-white">
+                                    <td><strong>–</strong> huir:</td>
+                                    <td>hu<strong>y</strong>a</td>
+                                    <td>hu<strong>y</strong>as</td>
+                                    <td>hu<strong>y</strong>a</td>
+                                    <td>hu<strong>y</strong>a</td>
+                                    <td>hu<strong>y</strong>amos</td>
+                                    <td>hu<strong>y</strong>áis</td>
+                                    <td>hu<strong>y</strong>an</td>
+                                    <td>hu<strong>y</strong>an</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="otros-line">
+                        Otros como <em>huir: concluir, construir, contribuir, destruir, influir</em>
+                    </div>
+                </div>
+
+                <!-- Tabla 7: ir -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> ir:</td>
+                                    <td><strong>vaya</strong></td>
+                                    <td><strong>vayas</strong></td>
+                                    <td><strong>vaya</strong></td>
+                                    <td><strong>vaya</strong></td>
+                                    <td><strong>vayamos</strong></td>
+                                    <td><strong>vayáis</strong></td>
+                                    <td><strong>vayan</strong></td>
+                                    <td><strong>vayan</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 8: haber -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> haber:</td>
+                                    <td><strong>haya</strong></td>
+                                    <td><strong>hayas</strong></td>
+                                    <td><strong>haya</strong></td>
+                                    <td><strong>haya</strong></td>
+                                    <td><strong>hayamos</strong></td>
+                                    <td><strong>hayáis</strong></td>
+                                    <td><strong>hayan</strong></td>
+                                    <td><strong>hayan</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 9: saber -->
+                <div class="table-block">
+                    <div class="table-scroll">
+                        <table class="conj-grid">
+                            <tbody>
+                                <tr class="row-pink">
+                                    <td><strong>–</strong> saber:</td>
+                                    <td><strong>sepa</strong></td>
+                                    <td><strong>sepas</strong></td>
+                                    <td><strong>sepa</strong></td>
+                                    <td><strong>sepa</strong></td>
+                                    <td><strong>sepamos</strong></td>
+                                    <td><strong>sepáis</strong></td>
+                                    <td><strong>sepan</strong></td>
+                                    <td><strong>sepan</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Punto 2: Usos -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>El presente de subjuntivo se usa:</span>
+            </div>
+
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span class="dash-mark">–</span> con algunos verbos y construcciones que expresan deseos.
+                </div>
+                <div class="sub-examples">
+                    <div><em><strong>¡Ojalá (que)</strong> no <strong>haya</strong> más guerras!</em></div>
+                </div>
+            </div>
+
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span class="dash-mark">–</span> con algunos verbos y expresiones que expresan probabilidad o duda.
+                </div>
+                <div class="sub-examples">
+                    <div><em>–¿Estás esperando a Manuel? –Sí, pero <strong>puede que</strong> no <strong>venga</strong> hoy. Tenía mucho trabajo.</em></div>
+                </div>
+            </div>
+
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span class="dash-mark">–</span> con algunos verbos y expresiones que expresan diversos sentimientos.
+                </div>
+                <div class="sub-examples">
+                    <div><em><strong>Siento</strong> que Alberto no <strong>vaya</strong> a tu concierto, pero no se encuentra bien.</em></div>
+                    <div><em>–Luis sabe que te vas a ir a Argentina. –Es igual. <strong>No me importa</strong> que lo <strong>sepa</strong>.</em></div>
+                </div>
+            </div>
+
+            <div class="sub-point">
+                <div class="sub-point-header">
+                    <span class="dash-mark">–</span> con algunas expresiones que sirven para valorar acciones o situaciones.
+                </div>
+                <div class="sub-examples">
+                    <div><em><strong>Es lógico que construyan</strong> más carreteras. Cada día hay más coches.</em></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Punto 3: Órdenes o instrucciones -->
+        <section class="bullet-section">
+            <div class="bullet-title">
+                <span class="bullet-circle">●</span>
+                <span>También se usa el subjuntivo para dar órdenes o instrucciones.</span>
+            </div>
+            <div class="sub-examples" style="margin-left: 3.8rem;">
+                <div><em>–Le llama el señor Quintana. –Ahora no puedo atenderle. <strong>Que</strong> te <strong>diga</strong> qué quiere.</em></div>
+            </div>
+
+            <div class="extra-note">
+                En algunos casos se trata de una repetición de una orden anterior.
+            </div>
+            <div class="sub-examples" style="margin-left: 3.8rem;">
+                <div><em>–Vete. –No quiero. <strong>–Que te vayas</strong>. Déjame en paz.</em></div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter' && (event.target.tagName === 'INPUT' || event.target.tagName === 'SELECT')) {
+                event.preventDefault();
+                const inputs = Array.from(document.querySelectorAll('input:not([disabled]), select:not([disabled])'));
+                const index = inputs.indexOf(event.target);
+                if (index > -1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
